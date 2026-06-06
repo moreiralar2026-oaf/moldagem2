@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Moldagens em Prótese Total - Odontologia</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #34495e;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        nav {
+            background: var(--secondary);
+            padding: 0.5rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            background: var(--white);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+        h2 {
+            color: var(--accent);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 0.5rem;
+        }
+        .question {
+            background: #f9f9f9;
+            border-left: 5px solid var(--accent);
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            border-radius: 0 4px 4px 0;
+        }
+        .question strong {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--secondary);
+        }
+        .answer {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .comment {
+            font-style: italic;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-top: 0.5rem;
+            display: block;
+        }
+        .flashcard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .flashcard {
+            perspective: 1000px;
+            height: 200px;
+            cursor: pointer;
+        }
+        .flashcard-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+            box-shadow: var(--shadow);
+            border-radius: 8px;
+        }
+        .flashcard.flipped .flashcard-inner {
+            transform: rotateY(180deg);
+        }
+        .flashcard-front, .flashcard-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+        .flashcard-front {
+            background-color: var(--white);
+            color: var(--primary);
+            font-weight: bold;
+        }
+        .flashcard-back {
+            background-color: var(--accent);
+            color: var(--white);
+            transform: rotateY(180deg);
+            font-size: 0.9rem;
+        }
+        .mindmap {
+            background: #fdf6e3;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px dashed #d33682;
+        }
+        .mindmap ul {
+            list-style-type: none;
+        }
+        .mindmap li {
+            margin-bottom: 0.5rem;
+        }
+        .mindmap .node {
+            font-weight: bold;
+            color: #d33682;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary);
+            color: var(--white);
+            margin-top: 2rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: var(--accent);
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Moldagens em Prótese Total</h1>
+    <p>Guia Completo de Estudos para o 5º Ano de Odontologia</p>
+</header>
+
+<nav>
+    <a href="#questoes">100 Questões</a>
+    <a href="#mapas">Mapas Mentais</a>
+    <a href="#flashcards">Flashcards</a>
+</nav>
+
+<div class="container">
+    <section id="resumo">
+        <h2>Resumo Técnico</h2>
+        <p>Este guia sintetiza as diretrizes clínicas e laboratoriais para a realização de moldagens em Prótese Total, abrangendo desde a fase preliminar (anatômica) até a funcional. A precisão técnica em cada etapa é imperativa para o sucesso clínico do tratamento protético.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Gesso Odontológico</th>
+                    <th>Relação Água/Pó (ml/100g)</th>
+                    <th>Aplicação Principal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tipo II (Paris/Comum)</td>
+                    <td>45 a 50</td>
+                    <td>Modelos de estudo e montagem em articulador</td>
+                </tr>
+                <tr>
+                    <td>Tipo III (Pedra)</td>
+                    <td>28 a 30</td>
+                    <td>Modelos de trabalho e bases de prova</td>
+                </tr>
+                <tr>
+                    <td>Tipo IV (Pedra Especial)</td>
+                    <td>22 a 28</td>
+                    <td>Modelos de alta precisão e troquéis</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="questoes">
+        <h2>100 Questões Comentadas</h2>
+        <div id="questions-container">
+            <!-- Questões serão inseridas aqui via JS ou manualmente -->
+        </div>
+    </section>
+
+    <section id="mapas">
+        <h2>Mapas Mentais Estruturados</h2>
+        <div class="mindmap">
+            <ul>
+                <li><span class="node">Moldagem em PT</span>
+                    <ul>
+                        <li><span class="node">Anatômica (Preliminar)</span>
+                            <ul>
+                                <li>Objetivo: Modelo de Estudo</li>
+                                <li>Material: Alginato</li>
+                                <li>Moldeira: Estoque</li>
+                            </ul>
+                        </li>
+                        <li><span class="node">Funcional</span>
+                            <ul>
+                                <li>Objetivo: Modelo de Trabalho</li>
+                                <li>Material: Pasta Zinco-enólica / Elastômeros</li>
+                                <li>Moldeira: Individual (RAAQ)</li>
+                                <li>Etapa: Selamento Periférico (Godiva Tipo I)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="flashcards">
+        <h2>Flashcards Interativos</h2>
+        <p>Clique no card para ver a resposta!</p>
+        <div class="flashcard-grid" id="flashcards-container">
+            <!-- Flashcards serão inseridos aqui -->
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Manus AI - Material de Apoio Acadêmico</p>
+</footer>
+
+<script>
+    const questions = [
+        { q: "Qual o principal objetivo da moldagem em Prótese Total?", a: "Obter o molde (negativo) para gerar o modelo (positivo).", c: "Fundamental para reproduzir a anatomia bucal." },
+        { q: "Quais os dois tipos principais de moldagem em PT?", a: "Anatômica (Preliminar) e Funcional.", c: "A anatômica inicia o fluxo e a funcional finaliza." },
+        { q: "O que é a Moldagem Anatômica?", a: "Moldagem inicial da área chapeável com moldeiras de estoque.", c: "Visa obter o modelo de estudo." },
+        { q: "Qual o objetivo da Moldagem Funcional?", a: "Reprodução da área chapeável em posição dinâmica.", c: "Garante retenção e estabilidade." },
+        { q: "Qual a sequência clínica da PT?", a: "Exame -> Mold. Preliminar -> Mod. Estudo -> Moldeira Indiv. -> Mold. Funcional -> Mod. Trabalho.", c: "Seguir a ordem garante precisão." },
+        { q: "Finalidade da moldagem preliminar?", a: "Obtenção do modelo anatômico e diagnóstico.", c: "Base para a moldeira individual." },
+        { q: "Moldeiras da fase preliminar?", a: "Moldeiras de estoque.", c: "Podem ser de alumínio ou plástico." },
+        { q: "Critério de seleção da moldeira de estoque?", a: "Largura da porção posterior.", c: "Deve abranger toda a área necessária." },
+        { q: "O que fazer se a moldeira não cobrir tudo?", a: "Individualizar com cera periférica ou godiva.", c: "Garante o suporte ao material." },
+        { q: "Objetivo da individualização da moldeira?", a: "Suporte ao material e redução de bolhas.", c: "Melhora a qualidade do molde." },
+        { q: "Posição do paciente na moldagem superior?", a: "Cabeça no encosto, Plano de Camper paralelo ao solo.", c: "Referência anatômica padrão." },
+        { q: "Posição do operador na moldagem inferior?", a: "À frente do paciente, levemente à direita.", c: "Garante pressão simétrica." },
+        { q: "Material padrão para moldagem anatômica?", a: "Alginato (Hidrocoloide Irreversível).", c: "Excelente custo-benefício." },
+        { q: "Componente principal do alginato?", a: "Sal de alginato (sódio ou potássio).", c: "Formador do gel." },
+        { q: "Reator do alginato?", a: "Sulfato de cálcio.", c: "Promove a gelificação." },
+        { q: "Retardador do alginato?", a: "Fosfato trissódico.", c: "Controla o tempo de trabalho." },
+        { q: "Efeito da água fria no alginato?", a: "Retarda a presa.", c: "Dá mais tempo de trabalho." },
+        { q: "Efeito de mais água no alginato?", a: "Retarda levemente a presa.", c: "Altera a consistência." },
+        { q: "Efeito da espatulação vigorosa?", a: "Encurta o tempo de presa.", c: "Acelera a reação química." },
+        { q: "Vantagem do alginato?", a: "Baixo custo e hidrofilia.", c: "Fácil manipulação." },
+        { q: "Desvantagem do alginato?", a: "Instabilidade dimensional.", c: "Exige vazamento imediato." },
+        { q: "O que é sinérese?", a: "Perda de água do material.", c: "Causa contração do molde." },
+        { q: "O que é embebição?", a: "Absorção de água pelo material.", c: "Causa expansão do molde." },
+        { q: "Fases da moldagem funcional?", a: "Selamento Periférico e Moldagem Funcional.", c: "Ambas são complementares." },
+        { q: "Material da moldeira individual?", a: "Resina Acrílica Ativada Quimicamente (RAAQ).", c: "Feita sobre o modelo de estudo." },
+        { q: "Requisitos da moldeira individual?", a: "Rígida, adaptada e com cabos.", c: "Crucial para precisão." },
+        { q: "Fases da RAAQ?", a: "Arenosa, Pegajosa, Plástica, Borrachoide, Rígida.", c: "Trabalhar na fase plástica." },
+        { q: "Fase arenosa da RAAQ?", a: "Aspecto de areia molhada.", c: "Início da mistura." },
+        { q: "Fase pegajosa da RAAQ?", a: "Início da viscosidade, forma fios.", c: "Não deve ser manipulada." },
+        { q: "Fase plástica da RAAQ?", a: "Fase de trabalho (massa).", c: "Ideal para moldar a moldeira." },
+        { q: "Fase borrachoide da RAAQ?", a: "Recuperação elástica.", c: "Não aceita mais deformação." },
+        { q: "Fase rígida da RAAQ?", a: "Finalização, resistência total.", c: "Pronta para uso." },
+        { q: "Materiais para Selamento Periférico?", a: "Godiva Tipo I ou Silicone de Adição denso.", c: "Cria a vedação da borda." },
+        { q: "Objetivo do selamento periférico?", a: "Preservar adesão e coesão com saliva.", c: "Evita entrada de ar." },
+        { q: "Material rígido para moldagem funcional?", a: "Pasta zinco-enólica.", c: "Excelente escoamento." },
+        { q: "Materiais elásticos para moldagem funcional?", a: "Silicones, poliéter ou polissulfetos.", c: "Usados em áreas retentivas." },
+        { q: "Protocolo de desinfecção?", a: "Hipoclorito 1% por 10 minutos.", c: "Garante a biossegurança." },
+        { q: "Relação água/pó Gesso Tipo II?", a: "45-50 ml / 100g.", c: "Gesso comum." },
+        { q: "Relação água/pó Gesso Tipo III?", a: "28-30 ml / 100g.", c: "Gesso pedra." },
+        { q: "Relação água/pó Gesso Tipo IV?", a: "22-28 ml / 100g.", c: "Gesso pedra especial." },
+        { q: "Por que vazar o gesso imediato no alginato?", a: "Evitar sinérese e embebição.", c: "Mantém a fidelidade dimensional." },
+        { q: "O que é godiva?", a: "Material termoplástico.", c: "Amolece no calor, endurece no frio." },
+        { q: "Temperatura Godiva Tipo I?", a: "Aproximadamente 50°C.", c: "Bastão verde." },
+        { q: "Temperatura Godiva Tipo II?", a: "Aproximadamente 56°C.", c: "Placa marrom." },
+        { q: "Vantagem da godiva?", a: "Permite correções e baixo custo.", c: "Reutilizável na mesma sessão." },
+        { q: "Desvantagem da godiva?", a: "Compressão desigual.", c: "Exige habilidade." },
+        { q: "Importância do exame clínico?", a: "Diagnóstico e planejamento.", c: "Identifica áreas de risco." },
+        { q: "Por que a moldeira individual deve ser rígida?", a: "Evitar deformações durante a moldagem.", c: "Garante a precisão do registro." },
+        { q: "Função dos cabos na moldeira?", a: "Facilitar a manipulação.", c: "Ponto de apoio seguro." },
+        { q: "O que é área chapeável?", a: "Superfície da mucosa coberta pela prótese.", c: "Área de suporte principal." },
+        { q: "Por que moldagem funcional é dinâmica?", a: "Para registrar tecidos em movimento.", c: "Simula fala e mastigação." },
+        { q: "Diferença entre molde e modelo?", a: "Molde é negativo, modelo é positivo.", c: "O molde gera o modelo." },
+        { q: "Por que alginato é irreversível?", a: "Reação química não retorna ao estado sol.", c: "Diferente do ágar." },
+        { q: "Componentes da PT?", a: "Base e dentes artificiais.", c: "A base assenta na área chapeável." },
+        { q: "O que é Plano de Camper?", a: "Linha asa do nariz ao trágus.", c: "Referência de paralelismo." },
+        { q: "Por que pressão simétrica na inferior?", a: "Distribuição homogênea do material.", c: "Evita báscula da prótese." },
+        { q: "Função do fosfato trissódico?", a: "Retardador de presa.", c: "Aumenta o tempo de trabalho." },
+        { q: "Por que alginato é hidrofílico?", a: "Adapta-se bem a tecidos úmidos.", c: "Facilita a moldagem com saliva." },
+        { q: "Diferença Godiva I e II?", a: "Temperatura de fusão.", c: "I (50°C) vs II (56°C)." },
+        { q: "Por que não usar pasta zinco-enólica em retenções?", a: "Pode fraturar ou machucar.", c: "É um material rígido." },
+        { q: "Importância da desinfecção?", a: "Evita contaminação cruzada.", c: "Protege o laboratório." },
+        { q: "Erro na proporção de gesso?", a: "Altera resistência e precisão.", c: "Compromete o modelo final." },
+        { q: "Diferença moldeira lisa vs perfurada?", a: "Tipo de retenção do material.", c: "Perfurada é mecânica." },
+        { q: "Cera periférica na moldeira?", a: "Individualiza a extensão.", c: "Melhora o fundo de vestíbulo." },
+        { q: "Fenômenos de retenção?", a: "Adesão e Coesão.", c: "Dependem da saliva." },
+        { q: "Modelo de estudo ideal?", a: "Sem bolhas, fiel à anatomia.", c: "Base do planejamento." },
+        { q: "Rigidez da moldeira individual?", a: "Fundamental para não deformar.", c: "Mantém dimensões precisas." },
+        { q: "Por que usar RAAQ?", a: "Praticidade e rapidez.", c: "Auto-cura química." },
+        { q: "Silicone Adição vs Condensação?", a: "Adição é mais estável.", c: "Condensação libera álcool." },
+        { q: "O que é vazamento imediato?", a: "Vazar gesso em até 15 min.", c: "Regra de ouro do alginato." },
+        { q: "Godiva verde em bastão?", a: "Usada no selamento periférico.", c: "Baixa fusão." },
+        { q: "Godiva marrom em placa?", a: "Bases de prova ou rebordos reabsorvidos.", c: "Alta fusão." },
+        { q: "Riscos de moldagem imprecisa?", a: "Dor e instabilidade da prótese.", c: "Fracasso do tratamento." },
+        { q: "Manipulação química da resina?", a: "Garante propriedades ideais.", c: "Evita porosidade." },
+        { q: "O que é modelo de trabalho?", a: "Modelo para confecção da prótese.", c: "Obtido da moldagem funcional." },
+        { q: "Seleção da moldeira de estoque?", a: "Primeiro passo para o sucesso.", c: "Economiza tempo." },
+        { q: "Custo do alginato?", a: "Muito baixo.", c: "Acessível para triagem." },
+        { q: "Fase plástica vs borrachoide?", a: "Plástica molda, borrachoide recupera.", c: "Momento crítico." },
+        { q: "Controle térmico do alginato?", a: "Água fria = mais tempo.", c: "Dica clínica valiosa." },
+        { q: "Cabos na moldeira individual?", a: "Controle de inserção e remoção.", c: "Estabilidade manual." },
+        { q: "Selamento periférico?", a: "Vedação hermética das bordas.", c: "Chave da retenção." },
+        { q: "Correções com godiva?", a: "Possível por ser termoplástica.", c: "Vantagem sobre elastômeros." },
+        { q: "Compressão da godiva?", a: "Pode ser excessiva em áreas moles.", c: "Cuidado clínico." },
+        { q: "Detalhes: Alginato vs Elastômeros?", a: "Elastômeros são superiores.", c: "Indicados para funcional." },
+        { q: "Delimitação da área chapeável?", a: "Evita sobre-extensão.", c: "Conforto muscular." },
+        { q: "Ativação química da RAAQ?", a: "Reação monômero/polímero.", c: "Sem luz ou calor externo." },
+        { q: "Adesão vs Coesão?", a: "Adesão (diferentes), Coesão (iguais).", c: "Física da retenção." },
+        { q: "Moldeira pequena demais?", a: "Comprime tecidos e falta área.", c: "Molde incompleto." },
+        { q: "Gesso Pedra Especial?", a: "Tipo IV, alta dureza.", c: "Para modelos definitivos." },
+        { q: "Lavagem pós-desinfecção?", a: "Remove resíduos químicos.", c: "Não interfere no gesso." },
+        { q: "Posição dinâmica?", a: "Ativação muscular pelo paciente.", c: "Registra função real." },
+        { q: "Objetivo: Anatômica vs Funcional?", a: "Anatômica (estudo), Funcional (trabalho).", c: "Processo evolutivo." },
+        { q: "Instabilidade do alginato?", a: "Mudança volumétrica rápida.", c: "Ponto fraco do material." },
+        { q: "Benefícios da PT bem feita?", a: "Mastigação e estética.", c: "Qualidade de vida." },
+        { q: "Seleção do material?", a: "Decisão clínica baseada no caso.", c: "Personalização do tratamento." },
+        { q: "Por que RAAQ rígida?", a: "Distribuição uniforme de pressão.", c: "Fidelidade do registro." },
+        { q: "Fatores de presa do alginato?", a: "Água, pó e espatulação.", c: "Tríade de controle." },
+        { q: "Termoplasticidade da godiva?", a: "Mudança física reversível.", c: "Versatilidade." },
+        { q: "Selamento vs Estabilidade?", a: "Selamento gera vácuo/retenção.", c: "Base da estabilidade." },
+        { q: "Precisão técnica?", a: "Soma de pequenos acertos.", c: "Sucesso final garantido." }
+    ];
+
+    const qContainer = document.getElementById('questions-container');
+    questions.forEach((item, index) => {
+        const div = document.createElement('div');
+        div.className = 'question';
+        div.innerHTML = `
+            <strong>Questão ${index + 1}: ${item.q}</strong>
+            <p class="answer">Resposta: ${item.a}</p>
+            <span class="comment">Comentário: ${item.c}</span>
+        `;
+        qContainer.appendChild(div);
+    });
+
+    const fContainer = document.getElementById('flashcards-container');
+    questions.slice(0, 20).forEach(item => { // Mostrando os primeiros 20 flashcards para exemplo
+        const card = document.createElement('div');
+        card.className = 'flashcard';
+        card.onclick = () => card.classList.toggle('flipped');
+        card.innerHTML = `
+            <div class="flashcard-inner">
+                <div class="flashcard-front">${item.q}</div>
+                <div class="flashcard-back">${item.a}</div>
+            </div>
+        `;
+        fContainer.appendChild(card);
+    });
+</script>
+
+</body>
+</html>
